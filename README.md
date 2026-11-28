@@ -6,7 +6,7 @@
 
 I lead the engineering of the systems behind **quantitative investing** at **Daemon Investments**, a systematic asset manager. My work covers distributed, low-latency platforms for **trade execution**, **real-time risk** and **real-time market data**.
 
-📍 São Paulo, Brazil · 🎓 Escola Politécnica da USP · 💼 [LinkedIn](https://www.linkedin.com/in/robsonramosabrao/)
+📍 São Paulo, Brazil  · 💼 [LinkedIn](https://www.linkedin.com/in/robsonramosabrao/)
 
 </div>
 
@@ -69,13 +69,7 @@ On the side, I explore the math underneath: derivatives pricing, volatility mode
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
-
-## 📚 Areas of study
-
-`Options & derivatives` · `Volatility modeling` · `Portfolio theory & CAPM` · `Time series (ARIMA, EWMA)` · `Graph theory` · `Combinatorics` · `Functional programming`
-
----
+--- 
 
 <div align="center">
 
