@@ -2,11 +2,11 @@
 
 # Hi, I'm Robson 👋
 
-**Software Engineer · Quantitative Finance · Data Engineering**
+**Software Engineering Leader · Trading Systems · Risk · Real-time Data**
 
-I build software where **code meets finance**: option pricing engines, risk and sensitivity models, and data pipelines for financial market data.
+I lead the engineering of the systems behind **quantitative investing** at **Daemon Investments**, a systematic asset manager. My work covers distributed, low-latency platforms for **trade execution**, **real-time risk** and **real-time market data**.
 
-📍 São Paulo, Brazil · 💼 Open to opportunities
+📍 São Paulo, Brazil · 🎓 Escola Politécnica da USP · 💼 [LinkedIn](https://www.linkedin.com/in/robsonramosabrao/)
 
 </div>
 
@@ -14,10 +14,12 @@ I build software where **code meets finance**: option pricing engines, risk and 
 
 ## 🔭 What I work on
 
-- 📈 **Quantitative finance**: derivatives pricing (Black-Scholes, Black-76), volatility modeling (EWMA), regression-based stress testing
-- 🏗️ **Data engineering**: ETL pipelines over large public datasets, async ingestion, REST APIs, MongoDB, Docker
-- 🧩 **Computer science fundamentals**: data structures, algorithms, graph theory, functional programming
-- 🌐 **Full-stack development**: .NET / C#, Python / Flask, TypeScript SPAs
+- ⚙️ **Systems engineering for quant trading**: distributed architectures that turn systematic strategies into production systems
+- ⚡ **Execution**: order routing and execution infrastructure where latency, correctness and resilience are non-negotiable
+- 🛡️ **Risk**: real-time exposure, limits and sensitivity monitoring across portfolios and strategies
+- 📡 **Real-time data**: streaming market data pipelines feeding models, risk engines and monitoring
+
+On the side, I explore the math underneath: derivatives pricing, volatility models, financial data engineering and classic computer science, as the projects below show.
 
 ---
 
